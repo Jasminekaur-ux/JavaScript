@@ -20,3 +20,49 @@ person.greeting = function () {
 };
 console.log(person.greeting()); //"()" Accessing method of object
 
+ const tinderUser = new Object();
+ const tinderuser = {}
+
+ console.log(tinderuser);
+
+ tinderuser.id = "123abc";
+ tinderuser.name = "SAM";
+ tinderuser.isLoggedIn = false;
+ tinderuser.age = 19;   
+ console.log(tinderuser);
+
+ const regularUser = {
+    email: "regular@example.com",
+    "full name": {
+        "first name": "John",
+        "last name": "Doe"
+    }
+}
+console.log(regularUser["full name"]["first name"]); // This method is used to access nested object properties whose keys contain spaces.
+
+
+
+const obj1 = {1: "a", 2: "b"};
+const obj2 = {3: "a", 4: "b"};
+const obj3 = {5: "a", 6: "b"};
+
+const object4 = Object.assign({}, obj1, obj2, obj3);
+console.log(object4);
+
+// lets say i am working in firm and i need to retrive the user data from the database.
+// i will use the object destructuring method to get the data from the database.
+
+const user = [
+    {
+        id: 1,
+        email: "user@example.com"
+    },
+    {
+        id: 2,
+        email: "g@example.com"
+    }
+];
+
+console.log(user[1].email);
+console.log(tinderuser);
+console.log(Object.keys(tinderuser)); // This method is used to get the keys of the object.
